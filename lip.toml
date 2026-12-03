@@ -5,7 +5,7 @@ version = "0.1.0"
 [info]
 name = "SoundPhysics"
 description = "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Sound Physics Remastered: realistic sound occlusion, reverb and absorption through blocks."
-tags = ["platform:levilamina", "type:mod", "client", "audio", "immersive"]
+tags = ["platform:levilamina", "type:mod", "client", "audio", "immersive", "utility"]
 logo = "https://raw.githubusercontent.com/ch1-k-mc/SoundPhysics-Bedrock/main/docs/images/icon.png"
 
 # Client only. LeviLamina 26.60 has no "client" variant: the entry is picked by side.
